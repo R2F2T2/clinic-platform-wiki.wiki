@@ -35,7 +35,7 @@
 * **Шаг 4.** При необходимости скорректируйте автосгенерированный **Slug** и нажмите кнопку **«Сохранить»**.
 
 <p align="center">
-  <img src="./images/add-directions.png" alt="Панель управления направлениями" style="max-width: 100%; height: auto;" />
+  <img src="./images/add-directions.png" alt="Реестр направлений" style="max-width: 100%; height: auto;" />
 </p>
 
 <p align="center">
