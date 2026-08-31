@@ -1,17 +1,19 @@
-### 🏥 ClinicPlatform Wiki
+### 🏥 ClinicPlatform
 
-* 🏠 [Главная](Home)
-
----
-
-**Управление контентом**
-* [Врачи и лекторы](Doctors-Management)
-* [Направления](Directions-Management)
-* [Продукты](Products-Management)
+* 🏠 **[Главная](Home)**
 
 ---
 
-**Медиасервисы**
-* [Контур.Толк](Kontur-Talk-Guide)
-* [Kinescope](Kinescope-Guide)
-* [PDF-методички](PDF-Manuals-Guide)
+### 📂 Контент-менеджмент
+
+* 👨‍⚕️ **[Врачи и лекторы](Doctors-Management)**
+* 🏷️ **[Направления](Directions-Management)**
+* 📦 **[Продукты](Products-Management)**
+
+---
+
+### 🔌 Интеграции
+
+* 🎙️ **[Контур.Толк](Kontur-Talk-Guide)**
+* 🎥 **[Kinescope](Kinescope-Guide)**
+* 📄 **[PDF-методички](PDF-Manuals-Guide)**
