@@ -17,20 +17,20 @@
 * **Шаг 1.** Перейдите на сайт [Kinescope](https://kinescope.ru/) и авторизуйтесь под рабочей учетной записью.
 * **Шаг 2.** Зайдите в нужное **Пространство** или создайте новое.
 * **Шаг 3.** Перейдите во вкладку **Каталог** и нажмите иконку **➕** для создания нового проекта.
-  ![Вкладка Каталог](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kinescope-add-new-project.png)
+![Вкладка Каталог](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kinescope-add-new-project.png)
 
 * **Шаг 4.** В модальном окне **«Новый проект»** введите наименование в поле **«Название»**, а в выпадающем списке **«Где можно показывать плеер?»** выберите значение **«На указанных доменах»**.
-  ![Модальное окно Новый проект](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Kiinescope-new-project-modal.png)
+![Модальное окно Новый проект](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Kiinescope-new-project-modal.png)
 
 * **Шаг 5.** В модальном окне **«Домены»** введите домен Платформы (например, `https://clinicplatform.r2t2f2.ru/`) и нажмите клавишу **Enter**. После активации кнопки нажмите **«Добавить»**.
-  ![Модальное окно Домены](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kinescope-add-domain-modal.png)
+![Модальное окно Домены](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kinescope-add-domain-modal.png)
 
 * **Шаг 6.** В окне **«Новый проект»** нажмите **«Создать проект»** для перехода в рабочую область проекта.
 * **Шаг 7.** В верхнем правом углу нажмите кнопку **«Новый»** и выберите пункт **«Загрузить файл»** (или **«Загрузить папку»**).
-  ![Меню добавления файла](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kineskope-add-new-file-menu.png)
+![Меню добавления файла](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kineskope-add-new-file-menu.png)
 
 * **Шаг 8.** Выберите видеофайл, нажмите **«Открыть»** и дождитесь завершения процесса загрузки и обработки.
-  ![Список видео](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kinescope-list-video.png)
+![Список видео](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kinescope-list-video.png)
 
 * **Шаг 9.** Двойным щелчком по строке загруженного файла откройте параметры видеозаписи:
   * Убедитесь, что домен Платформы присутствует в списке разрешенных.
@@ -38,15 +38,15 @@
 
   > ⚠️ **Внимание:** Скопируйте именно **ID видео** (буквенно-цифровой код), а не полную ссылку из строки браузера.
 
-  ![Настройки видео и скопированный ID](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Kineskope-copy-URL.png)
+![Настройки видео и скопированный ID](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Kineskope-copy-URL.png)
 
 * **Шаг 10.** Запустите воспроизведение видео и зафиксируйте его хронометраж (длительность).
-  ![Просмотр длительности видео](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Kinescope-duration.png)
+![Просмотр длительности видео](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Kinescope-duration.png)
 
 * **Шаг 11.** Перейдите в Административную панель Платформы в окно создания или редактирования продукта типа **«Запись»**:
   * Заполните поле **«Длительность»**.
   * Вставьте скопированный **ID видео** из Kinescope.
   * Нажмите кнопку **«Создать продукт»** (или **«Сохранить»**).
-  ![Модальное окно создания видеозаписи](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-new-recording-modal.png)
+![Модальное окно создания видеозаписи](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-new-recording-modal.png)
 
 * **Шаг 12.** Подтвердите сообщение системы об успешном сохранении.

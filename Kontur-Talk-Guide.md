@@ -19,21 +19,21 @@
 * **Шаг 1.** Перейдите на страницу сервиса [Контур.Толк](https://kontur.ru/talk) и авторизуйтесь под своей учетной записью.
 * **Шаг 2.** Перейдите в рабочее **Пространство** вашей организации.
 * **Шаг 3.** Во вкладке **Календарь** нажмите кнопку **«Запланировать встречу»** (или **«Создать»** ➔ **«Встречу в календаре»**).
-  ![Вкладка Календарь](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Kontur-add-new-webinar.png)
+![Вкладка Календарь](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Kontur-add-new-webinar.png)
 
 * **Шаг 4.** В модальном окне **«Новая встреча»** заполните поля: **«Тема встречи»**, **«Текст приглашения»**, **«Дата и время»**, после чего нажмите **«Далее»**.
-  ![Модальное окно встречи](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kontur-create-modal-0.png)
+![Модальное окно встречи](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kontur-create-modal-0.png)
 
 * **Шаг 5.** В шаге **«Выбор участников»** оставьте поля пустыми и нажмите **«Создать встречу»**.
-  ![Выбор участников](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kontur-create-modal-1.png)
+![Выбор участников](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kontur-create-modal-1.png)
 
 * **Шаг 6.** Скопируйте ссылку на созданную вебинарную комнату в буфер обмена, нажав на иконку копирования.
-  ![Копирование ссылки](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kontur-create-modal-2.png)
+![Копирование ссылки](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/kontur-create-modal-2.png)
 
 * **Шаг 7.** Откройте Административную панель Платформы в окне создания или редактирования продукта типа **«Живой вебинар»**:
   * Заполните поле **«Дата и время начала»**.
   * Вставьте скопированную ссылку на вебинар из буфера обмена в поле **«Ссылка на трансляцию»**.
   * Нажмите кнопку **«Создать продукт»** (или **«Сохранить»**).
-  ![Модальное окно создания вебинара](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-webinar-modal.png)
+![Модальное окно создания вебинара](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-webinar-modal.png)
 
 * **Шаг 8.** Дождитесь сообщения об успешном сохранении продукта.

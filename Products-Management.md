@@ -5,14 +5,19 @@
 ---
 
 ## 📑 Содержание
-* [Внешние медиасервисы](#-внешние-медиасервисы)
-* [Модель данных](#-модель-данных-createproductrequest)
-  * [Общие поля](#общие-поля)
-  * [Специфичные поля по типам](#специфичные-поля-по-типам)
-* [Пошаговые инструкции](#-пошаговые-инструкции)
-  * [Создание продукта](#-создание-продукта)
-  * [Редактирование продукта](#-редактирование-продукта)
-  * [Удаление продукта](#-удаление-продукта)
+- [📦 Управление продуктами](#-управление-продуктами)
+  - [📑 Содержание](#-содержание)
+  - [🔌 Внешние медиасервисы](#-внешние-медиасервисы)
+  - [📝 Модель данных (`CreateProductRequest`)](#-модель-данных-createproductrequest)
+    - [Общие поля](#общие-поля)
+    - [Специфичные поля по типам](#специфичные-поля-по-типам)
+      - [1. Онлайн-вебинар (`LiveWebinar`)](#1-онлайн-вебинар-livewebinar)
+      - [2. Видеозапись (`Recording`)](#2-видеозапись-recording)
+      - [3. Методичка (`Manual`)](#3-методичка-manual)
+  - [📖 Пошаговые инструкции](#-пошаговые-инструкции)
+    - [➕ Создание продукта](#-создание-продукта)
+    - [✏️ Редактирование продукта](#️-редактирование-продукта)
+    - [🗑️ Удаление продукта](#️-удаление-продукта)
 
 ---
 
@@ -68,22 +73,22 @@
 
 * **Шаг 1.** Перейдите в Административной панели в раздел **«Управление продуктами»**.
 * **Шаг 2.** Нажмите кнопку **«Добавить продукт»**.
-  ![Панель управления продуктами](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/product-panel.png)
+![Панель управления продуктами](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/product-panel.png)
 
 * **Шаг 3.** В модальном окне заполните **общие поля**: Тип продукта, Название, Описание, Цена, Врач, Направление.
-  ![Модальное окно создания продуктов](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-product-modal.png)
+![Модальное окно создания продуктов](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-product-modal.png)
 
 * **Шаг 4.** Заполните **специфичные поля** выбранного типа:
   * **4.1. Для Онлайн-вебинара:**
     * Укажите **Дату и время начала**.
     * Вставьте скопированную ссылку из Контур.Толк (см. **[Инструкцию по Контур.Толк](Kontur-Talk-Guide)**).
-    ![Форма вебинара](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-webinar-modal.png)
+![Форма вебинара](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-webinar-modal.png)
   * **4.2. Для Видеозаписи:**
     * Укажите **ID видео** из Kinescope и его **Длительность** (см. **[Инструкцию по Kinescope](Kinescope-Guide)**).
-    ![Форма видеозаписи](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-new-recording-modal.png)
+![Форма видеозаписи](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-new-recording-modal.png)
   * **4.3. Для Методички:**
     * Нажмите на поле **«PDF-файл»** и выберите нужный файл на вашем компьютере.
-    ![Форма методички](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-new-manual-modal.png)
+![Форма методички](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-new-manual-modal.png)
 
 * **Шаг 5.** Нажмите кнопку **«Создать продукт»** и дождитесь сообщения об успешном сохранении.
 
@@ -94,12 +99,12 @@
 * **Шаг 1.** Нажмите иконку **«Редактировать»** в строке соответствующего продукта.
 * **Шаг 2.** Внесите изменения в общие или специфичные поля:
   * **Редактирование вебинара:**
-    ![Редактирование вебинара](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-webinar-modal.png)
+![Редактирование вебинара](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-webinar-modal.png)
   * **Редактирование записи:**
-    ![Редактирование записи](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-recording-modal.png)
+![Редактирование записи](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-recording-modal.png)
   * **Редактирование методички:**
     > 💡 **Совет:** Если сам PDF-файл менять не требуется и ссылка уже присутствует в поле ввода, заново выбирать файл не нужно. При замене файла выберите новый через кнопку **«PDF-файл»**.
-    ![Редактирование методички](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-manual-modal.png)
+![Редактирование методички](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-manual-modal.png)
 * **Шаг 3.** Нажмите кнопку **«Сохранить»**.
 
 ---
