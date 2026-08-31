@@ -32,9 +32,13 @@
   > ℹ️ **Примечание:** Поле **Slug** сформируется автоматически в ЧПУ-формате (например, `kardiologiya`).
 * **Шаг 4.** При необходимости скорректируйте автосгенерированный **Slug** и нажмите кнопку **«Сохранить»**.
 
-![Панель управления направлениями](https://github.com/user-attachments/assets/837b69bd-9c19-478d-9439-b9cb6eb2e680)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/837b69bd-9c19-478d-9439-b9cb6eb2e680" alt="Панель управления направлениями" style="max-width: 100%; height: auto;" />
+</p>
 
-![Модальное окно создания направления](https://github.com/user-attachments/assets/a8f73718-6800-491b-98a3-6f8db8d7fb0a)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a8f73718-6800-491b-98a3-6f8db8d7fb0a" alt="Модальное окно создания направления" style="max-width: 100%; height: auto;" />
+</p>
 
 ---
 

@@ -73,22 +73,32 @@
 
 * **Шаг 1.** Перейдите в Административной панели в раздел **«Управление продуктами»**.
 * **Шаг 2.** Нажмите кнопку **«Добавить продукт»**.
-![Панель управления продуктами](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/product-panel.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/product-panel.png" alt="Панель управления продуктами" style="max-width: 100%; height: auto;" />
+</p>
 
 * **Шаг 3.** В модальном окне заполните **общие поля**: Тип продукта, Название, Описание, Цена, Врач, Направление.
-![Модальное окно создания продуктов](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-product-modal.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-product-modal.png" alt="Модальное окно создания продуктов" style="max-width: 100%; height: auto;" />
+</p>
 
 * **Шаг 4.** Заполните **специфичные поля** выбранного типа:
   * **4.1. Для Онлайн-вебинара:**
     * Укажите **Дату и время начала**.
     * Вставьте скопированную ссылку из Контур.Толк (см. **[Инструкцию по Контур.Толк](Kontur-Talk-Guide)**).
-![Форма вебинара](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-webinar-modal.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-webinar-modal.png" alt="Форма вебинара" style="max-width: 100%; height: auto;" />
+</p>
   * **4.2. Для Видеозаписи:**
     * Укажите **ID видео** из Kinescope и его **Длительность** (см. **[Инструкцию по Kinescope](Kinescope-Guide)**).
-![Форма видеозаписи](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-new-recording-modal.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-new-recording-modal.png" alt="Форма видеозаписи" style="max-width: 100%; height: auto;" />
+</p>
   * **4.3. Для Методички:**
     * Нажмите на поле **«PDF-файл»** и выберите нужный файл на вашем компьютере.
-![Форма методички](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-new-manual-modal.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-new-manual-modal.png" alt="Форма методички" style="max-width: 100%; height: auto;" />
+</p>
 
 * **Шаг 5.** Нажмите кнопку **«Создать продукт»** и дождитесь сообщения об успешном сохранении.
 
@@ -99,12 +109,18 @@
 * **Шаг 1.** Нажмите иконку **«Редактировать»** в строке соответствующего продукта.
 * **Шаг 2.** Внесите изменения в общие или специфичные поля:
   * **Редактирование вебинара:**
-![Редактирование вебинара](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-webinar-modal.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-webinar-modal.png" alt="Редактирование вебинара" style="max-width: 100%; height: auto;" />
+</p>
   * **Редактирование записи:**
-![Редактирование записи](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-recording-modal.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-recording-modal.png" alt="Редактирование записи" style="max-width: 100%; height: auto;" />
+</p>
   * **Редактирование методички:**
     > 💡 **Совет:** Если сам PDF-файл менять не требуется и ссылка уже присутствует в поле ввода, заново выбирать файл не нужно. При замене файла выберите новый через кнопку **«PDF-файл»**.
-![Редактирование методички](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-manual-modal.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Edit-manual-modal.png" alt="Редактирование методички" style="max-width: 100%; height: auto;" />
+</p>
 * **Шаг 3.** Нажмите кнопку **«Сохранить»**.
 
 ---
