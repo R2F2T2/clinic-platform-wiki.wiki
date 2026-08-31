@@ -76,6 +76,7 @@
 ![Панель управления продуктами](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/product-panel.png)
 
 * **Шаг 3.** В модальном окне заполните **общие поля**: Тип продукта, Название, Описание, Цена, Врач, Направление.
+
 ![Модальное окно создания продуктов](https://raw.githubusercontent.com/wiki/R2F2T2/clinic-platform-wiki/images/Create-product-modal.png)
 
 * **Шаг 4.** Заполните **специфичные поля** выбранного типа:
