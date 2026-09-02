@@ -34,9 +34,8 @@
 * **Шаг 2.** Нажмите кнопку **«Добавить врача»**.
 
 <p align="center">
-  <img src="/images/add-doctor-force.png" alt="Реестр врачей force" style="max-width: 100%; height: auto;" />
+  <img src="./images/add-doctor-force.png" alt="Реестр врачей force" style="max-width: 100%; height: auto;" />
 </p>
-
 * **Шаг 3.** В открывшейся форме укажите:
   * **ФИО:** полное имя специалиста.
   * **Специализация:** врачебная должность, ученая степень или регалии.
