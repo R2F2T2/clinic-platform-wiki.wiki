@@ -34,7 +34,7 @@
 * **Шаг 2.** Нажмите кнопку **«Добавить врача»**.
 
 <p align="center">
-  <img src="/images/add-doctor1.png" alt="Реестр врачей" style="max-width: 100%; height: auto;" />
+  <img src="/images/add-doctor-force.png" alt="Реестр врачей force" style="max-width: 100%; height: auto;" />
 </p>
 
 * **Шаг 3.** В открывшейся форме укажите:
